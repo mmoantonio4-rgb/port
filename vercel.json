@@ -1,0 +1,25 @@
+{
+  "productos": {
+    "camiseta": {
+      "img": "img/cover.webp",
+      "tag": "NEW DROP",
+      "name": "Camiseta Zombie Skate",
+      "desc": "Camiseta de edición limitada con el diseño original Back to the Primitive. Serigrafía de alta calidad, algodón 100%.",
+      "extra": ["Tallas", "S / M / L / XL / XXL"]
+    },
+    "deck": {
+      "img": "img/SKATEDIPT.webp",
+      "tag": "LIMITED",
+      "name": "Skate Deck",
+      "desc": "Tabla de skate con diseño doble impresión Back to the Primitive. Maple canadiense 7 capas. Diseño full-wrap exclusivo.",
+      "extra": ["Medida", "8.0\" / 8.25\" / 8.5\""]
+    },
+    "poster": {
+      "img": "img/wide.webp",
+      "tag": "PRINT",
+      "name": "Poster Panorámico",
+      "desc": "Impresión de alta resolución del artwork panorámico. Papel mate 300gr. Perfecta para enmarcar.",
+      "extra": ["Formato", "A2 / A1"]
+    }
+  }
+}
